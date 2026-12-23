@@ -367,6 +367,16 @@ window.SYRUS.content = {
    */
   socialLinks: [
     {
+      id: "youtube",
+      platform: "YouTube",
+      handle: "@thesyrus5510",
+      note: {
+        en: "Watch music releases, live sets & videos on The Syrus",
+        my: "သီချင်းများ၊ Live Set များနှင့် ဗီဒီယိုများ ကြည့်ရန်"
+      },
+      url: "https://www.youtube.com/@thesyrus5510"
+    },
+    {
       id: "tiktok",
       platform: "TikTok",
       handle: "@syrus_1996",
