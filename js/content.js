@@ -40,6 +40,7 @@ window.SYRUS.content = {
       navVentures: "Ventures",
       navShows: "Credits",
       navAbout: "About",
+      navPressKit: "Press Kit",
       navBooking: "Contact & Booking",
 
       heroEyebrow: "DJ · FUTURE BASS / MELODIC BASS PRODUCER · MYANMAR",
@@ -98,7 +99,12 @@ window.SYRUS.content = {
         { label: "Businesses", value: "The Mixing Academy · EMC DJ Sales & Services · SYRUS TV" }
       ],
 
-      bookingIndex: "06",
+      pressKitIndex: "06",
+      pressKitTitle: "Press Kit (Logos, Press Photos & Visuals)",
+      pressKitSub:
+        "Official high-resolution press assets for promoters, designers, media, and stage VJs.",
+
+      bookingIndex: "07",
       bookingTitle: "Contact & Booking",
       bookingSub:
         "Direct bookings for DJ SYRUS / 1996, plus dedicated contacts for The Mixing Academy and EMC DJ Sales & Services.",
@@ -165,6 +171,7 @@ window.SYRUS.content = {
       navVentures: "လုပ်ငန်းများ",
       navShows: "ဖျော်ဖြေမှုများ",
       navAbout: "အကြောင်းအရာ",
+      navPressKit: "Press Kit",
       navBooking: "ဆက်သွယ်ရန်နှင့် Booking",
 
       heroEyebrow: "မြန်မာနိုင်ငံ၏ လူသိများသော DJ · FUTURE BASS / MELODIC BASS PRODUCER",
@@ -223,7 +230,12 @@ window.SYRUS.content = {
         { label: "လုပ်ငန်းများ", value: "The Mixing Academy · EMC DJ Sales & Services · SYRUS TV" }
       ],
 
-      bookingIndex: "06",
+      pressKitIndex: "06",
+      pressKitTitle: "Press Kit (Logo၊ Press ဓာတ်ပုံနှင့် Visual များ)",
+      pressKitSub:
+        "ပွဲစီစဉ်သူများ၊ ဒီဇိုင်နာများ၊ မီဒီယာနှင့် စင်မြင့် VJ များအတွက် တရားဝင် High-Res ဖိုင်များ။",
+
+      bookingIndex: "07",
       bookingTitle: "ဆက်သွယ်ရန်နှင့် ပွဲငှားရမ်းခြင်း",
       bookingSub:
         "DJ SYRUS / 1996 ပွဲငှားရမ်းရန်နှင့် The Mixing Academy / EMC DJ Sales & Services တို့အတွက် သီးသန့်ဆက်သွယ်ရန် ဖုန်းနံပါတ်များ။",
@@ -567,6 +579,48 @@ window.SYRUS.content = {
       my: "မြန်မာနိုင်ငံတစ်ဝန်းရှိ ထင်ရှားသော Festival စင်မြင့်များစွာတွင် ပါဝင်ဖျော်ဖြေခဲ့သည်။"
     }
   },
+
+  /**
+   * Press Kit Download Folders — Google Drive links for SYRUS, 1996 & VJ Visuals
+   */
+  pressKitDownloads: [
+    {
+      id: "pk-syrus",
+      title: "SYRUS",
+      accent: "sky",
+      badge: { en: "Photo & Logo", my: "ဓာတ်ပုံနှင့် Logo" },
+      desc: {
+        en: "High-resolution SYRUS press portraits and official logo pack for event flyers, posters, and press features.",
+        my: "ပွဲပိုစတာများ၊ Flyer များနှင့် မီဒီယာများအတွက် SYRUS ၏ High-Res Press ဓာတ်ပုံနှင့် Official Logo ဖိုင်များ။"
+      },
+      cta: { en: "Download", my: "Download" },
+      url: "https://drive.google.com/drive/folders/1HywpqA4smE0rlj3howCzoKnxTuJgDIbb?usp=sharing"
+    },
+    {
+      id: "pk-1996",
+      title: "1996",
+      accent: "orange",
+      badge: { en: "Photo & Logo", my: "ဓာတ်ပုံနှင့် Logo" },
+      desc: {
+        en: "Official 1996 alias press portraits and logos for Afro House / Afro Tech bookings and releases.",
+        my: "Afro House / Afro Tech ပွဲများနှင့် Release များအတွက် 1996 alias ၏ Press ဓာတ်ပုံနှင့် Logo ဖိုင်များ။"
+      },
+      cta: { en: "Download", my: "Download" },
+      url: "https://drive.google.com/drive/folders/1_P3OtYFuYLV-hZlypEx20FifK6PhgF9-?usp=sharing"
+    },
+    {
+      id: "pk-vj",
+      title: "VJ",
+      accent: "teal",
+      badge: { en: "Stage Visuals", my: "စင်မြင့် Visuals" },
+      desc: {
+        en: "LED screen visuals, animated logos, and stage visual loops ready for festival and club VJs.",
+        my: "Festival နှင့် Club စင်မြင့် VJ များအတွက် LED Visual များနှင့် Animated Logo Visual ဖိုင်များ။"
+      },
+      cta: { en: "Download", my: "Download" },
+      url: "https://drive.google.com/drive/folders/1e9Zpuc9X9rowEsk31ubD2ONv4k2SJRsm?usp=sharing"
+    }
+  ],
 
   socials: [
     { label: "TikTok · @syrus_1996", url: "https://www.tiktok.com/@syrus_1996" },

@@ -233,7 +233,7 @@ html[lang="my"] .mono {
 .desktop-nav {
   display: flex;
   align-items: center;
-  gap: 22px;
+  gap: 18px;
 }
 
 .nav-link {
@@ -1435,7 +1435,88 @@ html[lang="my"] .about-body {
 }
 
 /* ==========================================================================
-   06 — Contact, Booking & Business Logo Contacts
+   06 — Press Kit Downloads (SYRUS, 1996, VJ Google Drive folders)
+   ========================================================================== */
+
+.presskit-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.presskit-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 28px;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-top: 4px solid var(--sky);
+  box-shadow: 0 22px 50px -24px rgba(0, 0, 0, 0.65);
+  transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease);
+}
+
+.presskit-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 28px 58px -24px rgba(0, 0, 0, 0.8);
+}
+
+.presskit-card[data-accent="orange"] {
+  border-top-color: #FB923C;
+}
+
+.presskit-card[data-accent="teal"] {
+  border-top-color: #2DD4BF;
+}
+
+.presskit-card-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.presskit-card[data-accent="orange"] .music-badge {
+  background: rgba(234, 88, 12, 0.2);
+  border-color: rgba(251, 146, 60, 0.45);
+  color: #FDBA74;
+}
+
+.presskit-card[data-accent="teal"] .music-badge {
+  background: rgba(13, 148, 136, 0.22);
+  border-color: rgba(45, 212, 191, 0.45);
+  color: #5EEAD4;
+}
+
+.presskit-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.2vw, 2rem);
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.15;
+}
+
+.presskit-desc {
+  margin: 0;
+  font-size: 15px;
+  color: var(--text-muted);
+  line-height: 1.7;
+  flex: 1;
+}
+
+.presskit-card-footer {
+  margin-top: auto;
+  padding-top: 6px;
+}
+
+.presskit-dl-btn {
+  width: 100%;
+}
+
+/* ==========================================================================
+   07 — Contact, Booking & Business Logo Contacts
    ========================================================================== */
 
 .booking-grid {
@@ -1913,6 +1994,7 @@ html[lang="my"] .about-body {
   }
 
   .music-grid,
+  .presskit-grid,
   .socials-strip {
     grid-template-columns: 1fr;
   }

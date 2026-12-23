@@ -30,6 +30,7 @@
   const venturesContainerEl = document.getElementById("ventures-container");
   const creditsGridEl = document.getElementById("credits-grid");
   const aboutSpecsEl = document.getElementById("about-specs");
+  const presskitGridEl = document.getElementById("presskit-grid");
   const socialListEl = document.getElementById("social-list");
   const businessContactsGridEl = document.getElementById("business-contacts-grid");
   const pressKitLink = document.getElementById("presskit-link");
@@ -543,12 +544,46 @@
       .join("");
   }
 
+  function renderPressKit() {
+    if (!presskitGridEl || !Array.isArray(content.pressKitDownloads)) return;
+
+    presskitGridEl.innerHTML = content.pressKitDownloads
+      .map(
+        (item) => `
+        <article class="presskit-card" data-accent="${escapeHtml(item.accent || "sky")}">
+          <div class="presskit-card-top">
+            <span class="music-platform mono">GOOGLE DRIVE</span>
+            <span class="music-badge mono">${escapeHtml(pick(item.badge))}</span>
+          </div>
+          <h3 class="presskit-title">${escapeHtml(item.title)}</h3>
+          <p class="presskit-desc">${escapeHtml(pick(item.desc))}</p>
+          <div class="presskit-card-footer">
+            <a
+              href="${escapeHtml(item.url)}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary presskit-dl-btn"
+            >
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              <span>${escapeHtml(pick(item.cta))}</span>
+            </a>
+          </div>
+        </article>`
+      )
+      .join("");
+  }
+
   function renderAllDynamic() {
     renderMusicAndSocials();
     renderGallery();
     renderVentures();
     renderCredits();
     renderAboutSpecs();
+    renderPressKit();
     renderBusinessContacts();
     if (lightboxIndex >= 0) {
       updateLightboxView();
