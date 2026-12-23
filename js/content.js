@@ -34,7 +34,7 @@ window.SYRUS.content = {
 
   i18n: {
     en: {
-      metaTitle: "SYRUS AKA 1996 — DJ & Music Producer",
+      metaTitle: "SYRUS — DJ & Future Bass / Melodic Bass Producer | Myanmar",
       navMusic: "Music",
       navPhotos: "Visuals",
       navVentures: "Ventures",
@@ -159,7 +159,7 @@ window.SYRUS.content = {
     },
 
     my: {
-      metaTitle: "SYRUS AKA 1996 — DJ နှင့် တေးဂီတထုတ်လုပ်သူ",
+      metaTitle: "SYRUS — မြန်မာနိုင်ငံ၏ DJ နှင့် Future Bass / Melodic Bass Producer",
       navMusic: "တေးဂီတ",
       navPhotos: "ဓာတ်ပုံများ",
       navVentures: "လုပ်ငန်းများ",
