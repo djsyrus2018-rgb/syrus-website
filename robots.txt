@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://syrus-website.vercel.app/sitemap.xml
+Sitemap: https://www.djsyrus1996.com/sitemap.xml
