@@ -324,16 +324,24 @@
     if (!venturesContainerEl || !content.ventures) return;
     const { lumina, syrusTv, subVentures } = content.ventures;
 
-    const ticketCtaHtml =
-      lumina.externalTicketUrl && lumina.externalTicketUrl.trim() !== ""
-        ? `<a href="${escapeHtml(
-            lumina.externalTicketUrl
-          )}" target="_blank" rel="noopener noreferrer" class="btn btn-primary">${escapeHtml(
-            pick(lumina.ticketBtn)
-          )} ↗</a>`
-        : `<button type="button" class="btn btn-primary" data-open-ticket>${escapeHtml(
-            pick(lumina.ticketBtn)
-          )}</button>`;
+    let ticketCtaHtml;
+    if (lumina.externalTicketUrl && lumina.externalTicketUrl.trim() !== "") {
+      ticketCtaHtml = `<a href="${escapeHtml(
+        lumina.externalTicketUrl
+      )}" target="_blank" rel="noopener noreferrer" class="btn btn-primary">${escapeHtml(
+        pick(lumina.ticketBtn)
+      )} ↗</a>`;
+    } else if (lumina.ticketEnabled) {
+      const phoneHref =
+        lumina.ticketPhoneHref || `tel:${String(lumina.ticketPhone || "").replace(/\s+/g, "")}`;
+      ticketCtaHtml = `<a href="${escapeHtml(phoneHref)}" class="btn btn-primary">${escapeHtml(
+        pick(lumina.ticketBtn)
+      )}</a>`;
+    } else {
+      ticketCtaHtml = `<button type="button" class="btn btn-disabled" disabled aria-disabled="true">${escapeHtml(
+        pick(lumina.ticketBtn)
+      )}</button>`;
+    }
 
     const tvMediaHtml =
       syrusTv.youtubePlaylistId && syrusTv.youtubePlaylistId.trim() !== ""

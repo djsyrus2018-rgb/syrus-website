@@ -432,9 +432,15 @@ window.SYRUS.content = {
         en: "An electronic music event series based in Naypyidaw, organized by SYRUS. Curating Afro House, House Music, and Melodic Techno nights with immersive production. Online tickets will be available directly here for upcoming editions.",
         my: "နေပြည်တော်တွင် ကျင်းပသည့် Electronic ဂီတပွဲစဉ်များကို SYRUS မှ Organizer အဖြစ် ဦးဆောင်စီစဉ်ပေးနေပါသည်။ Afro House၊ House Music နှင့် Melodic Techno ပွဲများဖြစ်ပြီး နောက်ပိုင်းပွဲများအတွက် Ticket များကိုလည်း ဤ website မှ တိုက်ရိုက်ဝယ်ယူနိုင်အောင် စီစဉ်ထားပါသည်။"
       },
-      ticketBtn: { en: "Buy / Reserve Ticket", my: "Ticket ဝယ်ယူ / မှာယူရန်" },
-      ticketNote: { en: "Upcoming editions · Online ticketing ready", my: "လာမည့်ပွဲစဉ်များ · Ticket ဝယ်ယူမှုစနစ် အဆင်သင့်" },
-      externalTicketUrl: "" // Paste live ticket checkout URL here later
+      ticketBtn: { en: "Call +959666133531", my: "Call +959666133531" },
+      ticketNote: {
+        en: "Opens when next event is announced",
+        my: "နောက်လာမည့်ပွဲ ကြေညာချိန်တွင် ဖွင့်လှစ်ပေးပါမည်"
+      },
+      ticketPhone: "+959666133531",
+      ticketPhoneHref: "tel:+959666133531",
+      ticketEnabled: false, // Change to `true` when an event launches to enable tap-to-call
+      externalTicketUrl: "" // Optional live ticket checkout URL
     },
     syrusTv: {
       name: "SYRUS TV",

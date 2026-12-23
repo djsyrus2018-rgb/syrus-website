@@ -435,6 +435,16 @@ html[lang="my"] .btn {
   color: var(--sky-ink);
 }
 
+.btn-disabled,
+.btn-disabled:hover {
+  background: rgba(148, 163, 184, 0.14);
+  color: rgba(182, 199, 220, 0.55);
+  border-color: rgba(148, 163, 184, 0.28);
+  opacity: 0.6;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
 .btn-led {
   width: 7px;
   height: 7px;
