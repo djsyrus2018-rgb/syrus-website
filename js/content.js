@@ -104,7 +104,7 @@ window.SYRUS.content = {
         "Direct bookings for DJ SYRUS / 1996, plus dedicated contacts for The Mixing Academy and EMC DJ Sales & Services.",
       directPhoneLabel: "Phone",
       directEmailLabel: "Direct Booking Email",
-      socialsLabel: "TikTok & Social",
+      socialsLabel: "Social",
       businessContactsHeading: "Business Contacts",
 
       formNameLabel: "Name",
@@ -229,7 +229,7 @@ window.SYRUS.content = {
         "DJ SYRUS / 1996 ပွဲငှားရမ်းရန်နှင့် The Mixing Academy / EMC DJ Sales & Services တို့အတွက် သီးသန့်ဆက်သွယ်ရန် ဖုန်းနံပါတ်များ။",
       directPhoneLabel: "ဖုန်းနံပါတ်",
       directEmailLabel: "တိုက်ရိုက် Booking အီးမေးလ်",
-      socialsLabel: "TikTok နှင့် Social",
+      socialsLabel: "Social",
       businessContactsHeading: "လုပ်ငန်းဆက်သွယ်ရန်",
 
       formNameLabel: "အမည်",
@@ -570,7 +570,7 @@ window.SYRUS.content = {
 
   socials: [
     { label: "TikTok · @syrus_1996", url: "https://www.tiktok.com/@syrus_1996" },
-    { label: "YouTube · A YOON x SYRUS — 4 Leaf", url: "https://www.youtube.com/watch?v=IFqmmGBsCE0" },
+    { label: "YouTube · The Syrus", url: "https://www.youtube.com/@thesyrus5510" },
     { label: "Facebook Page · DJ SYRUS", url: "https://www.facebook.com/p/DJ-SYRUS-100083118745445/" }
   ]
 };
