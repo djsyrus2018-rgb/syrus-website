@@ -22,6 +22,7 @@ window.SYRUS.content = {
   logoMain: "assets/logos/syrus-logo-3d.png",
   logoWhite: "assets/logos/syrus-logo-white.png",
   bookingEmail: "djsyrus2018@gmail.com",
+  formEndpoint: "https://formsubmit.co/ajax/djsyrus2018@gmail.com",
   bookingPhone: "+959 984830023",
   bookingPhoneHref: "tel:+959984830023",
   tiktokHandle: "@syrus_1996",
@@ -120,10 +121,16 @@ window.SYRUS.content = {
       formMessageLabel: "Message",
       formMessagePlaceholder: "Venue details, set length, concept, or timeline...",
       formSubmit: "Send Inquiry",
+      formSending: "Sending...",
       formErrorRequired: "Please complete your name, a valid email address, and a short message.",
-      formSuccessTitle: "Inquiry ready.",
+      formNetworkError:
+        "Could not send automatically right now. Please try again or email djsyrus2018@gmail.com directly.",
+      formSuccessTitle: "Message sent.",
       formSuccessBody:
-        "Thank you for reaching out to SYRUS AKA 1996. Click below to send this message directly via your email app.",
+        "Thank you for reaching out to SYRUS AKA 1996. Your booking inquiry has been delivered directly to djsyrus2018@gmail.com.",
+      formActivationTitle: "One-time Gmail activation needed.",
+      formActivationBody:
+        "FormSubmit sent an 'Activate Form' email to djsyrus2018@gmail.com (check Inbox or Spam). Click Activate once, and every inquiry after that will arrive directly in your Gmail.",
       formMailtoBtn: "Open in Email Client",
       formResetBtn: "Send Another",
 
@@ -239,10 +246,16 @@ window.SYRUS.content = {
       formMessageLabel: "မက်ဆေ့ချ်",
       formMessagePlaceholder: "ပွဲနေရာ၊ Set ကြာချိန်၊ အစီအစဉ် သို့မဟုတ် အသေးစိတ်အချက်အလက်...",
       formSubmit: "ပေးပို့ရန်",
+      formSending: "ပေးပို့နေပါသည်...",
       formErrorRequired: "အမည်၊ မှန်ကန်သော အီးမေးလ်လိပ်စာနှင့် မက်ဆေ့ချ်တို့ကို ပြည့်စုံစွာ ဖြည့်သွင်းပေးပါ။",
-      formSuccessTitle: "ပေးပို့ရန် အဆင်သင့်ဖြစ်ပါပြီ။",
+      formNetworkError:
+        "လောလောဆယ် အလိုအလျောက် မပို့နိုင်သေးပါ။ ထပ်စမ်းကြည့်ပါ သို့မဟုတ် Email App ဖြင့် တိုက်ရိုက်ပို့နိုင်ပါသည်။",
+      formSuccessTitle: "မက်ဆေ့ချ် ပေးပို့ပြီးပါပြီ။",
       formSuccessBody:
-        "SYRUS AKA 1996 ထံ ဆက်သွယ်ပေးသည့်အတွက် ကျေးဇူးတင်ပါသည်။ အောက်ပါခလုတ်မှတစ်ဆင့် သင်၏ Email App ဖြင့် တိုက်ရိုက်ပေးပို့နိုင်ပါသည်။",
+        "SYRUS AKA 1996 ထံ ဆက်သွယ်ပေးသည့်အတွက် ကျေးဇူးတင်ပါသည်။ သင်၏ Booking မက်ဆေ့ချ်ကို djsyrus2018@gmail.com ဆီ တိုက်ရိုက်ပေးပို့ပြီးပါပြီ။",
+      formActivationTitle: "Gmail မှာ တစ်ကြိမ် Activate လုပ်ပေးပါ။",
+      formActivationBody:
+        "ပထမဆုံးအကြိမ်ဖြစ်လို့ FormSubmit က djsyrus2018@gmail.com ဆီ (Inbox သို့ Spam) 'Activate Form' မေးလ်ပို့ထားပါတယ်။ အဲဒီလင့်ခ်ကို တစ်ခါနှိပ်ပြီးတာနဲ့ နောက်ပိုင်း inquiry အားလုံး Gmail ထဲ တိုက်ရိုက်ဝင်ပါလိမ့်မယ်။",
       formMailtoBtn: "Email App ဖြင့် ပေးပို့ရန်",
       formResetBtn: "နောက်တစ်စောင် ပို့ရန်",
 

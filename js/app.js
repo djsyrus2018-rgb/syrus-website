@@ -50,8 +50,11 @@
 
   // Booking form elements
   const bookingForm = document.getElementById("booking-form");
+  const formSubmitBtn = document.getElementById("form-submit-btn");
   const formErrorEl = document.getElementById("form-error");
   const formSuccessEl = document.getElementById("form-success");
+  const formSuccessTitleEl = document.getElementById("form-success-title");
+  const formSuccessBodyEl = document.getElementById("form-success-body");
   const formMailtoLink = document.getElementById("form-mailto-link");
   const formResetBtn = document.getElementById("form-reset-btn");
 
@@ -786,10 +789,14 @@
       }
     });
 
-    // Booking form submission
+    // Booking form submission (direct Gmail delivery via FormSubmit AJAX)
     if (bookingForm) {
-      bookingForm.addEventListener("submit", (e) => {
+      bookingForm.addEventListener("submit", async (e) => {
         e.preventDefault();
+        if (bookingForm.elements._honey && bookingForm.elements._honey.value) {
+          return;
+        }
+
         const name = bookingForm.elements.name.value.trim();
         const email = bookingForm.elements.email.value.trim();
         const typeSelect = bookingForm.elements.type;
@@ -806,7 +813,7 @@
 
         formErrorEl.hidden = true;
 
-        const subject = encodeURIComponent(`[SYRUS AKA 1996 Inquiry] ${typeText} — ${name}`);
+        const subjectText = `[SYRUS AKA 1996 Inquiry] ${typeText} — ${name}`;
         const bodyLines = [
           `Name: ${name}`,
           `Email: ${email}`,
@@ -816,12 +823,73 @@
           message
         ].filter((line, idx, arr) => line !== "" || (idx > 0 && arr[idx - 1] !== ""));
 
-        formMailtoLink.href = `mailto:${content.bookingEmail}?subject=${subject}&body=${encodeURIComponent(
-          bodyLines.join("\n")
-        )}`;
+        formMailtoLink.href = `mailto:${content.bookingEmail}?subject=${encodeURIComponent(
+          subjectText
+        )}&body=${encodeURIComponent(bodyLines.join("\n"))}`;
 
-        bookingForm.hidden = true;
-        formSuccessEl.hidden = false;
+        if (formSubmitBtn) {
+          formSubmitBtn.disabled = true;
+          formSubmitBtn.textContent = t("formSending");
+        }
+
+        try {
+          const endpoint =
+            content.formEndpoint || `https://formsubmit.co/ajax/${content.bookingEmail}`;
+          const res = await fetch(endpoint, {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              Accept: "application/json"
+            },
+            body: JSON.stringify({
+              name,
+              email,
+              _replyto: email,
+              _subject: subjectText,
+              inquiry_type: typeText,
+              date_and_city: dateCity || "Not specified",
+              message,
+              _template: "table",
+              _captcha: "false"
+            })
+          });
+
+          let data = {};
+          try {
+            data = await res.json();
+          } catch {
+            data = {};
+          }
+
+          const isSuccess = res.ok && (data.success === "true" || data.success === true);
+          const needsActivation =
+            typeof data.message === "string" && /activat/i.test(data.message);
+
+          if (isSuccess) {
+            if (formSuccessTitleEl) formSuccessTitleEl.textContent = t("formSuccessTitle");
+            if (formSuccessBodyEl) formSuccessBodyEl.textContent = t("formSuccessBody");
+            formMailtoLink.hidden = true;
+            bookingForm.hidden = true;
+            formSuccessEl.hidden = false;
+          } else if (needsActivation) {
+            if (formSuccessTitleEl) formSuccessTitleEl.textContent = t("formActivationTitle");
+            if (formSuccessBodyEl) formSuccessBodyEl.textContent = t("formActivationBody");
+            formMailtoLink.hidden = false;
+            bookingForm.hidden = true;
+            formSuccessEl.hidden = false;
+          } else {
+            formErrorEl.textContent = t("formNetworkError");
+            formErrorEl.hidden = false;
+          }
+        } catch {
+          formErrorEl.textContent = t("formNetworkError");
+          formErrorEl.hidden = false;
+        } finally {
+          if (formSubmitBtn) {
+            formSubmitBtn.disabled = false;
+            formSubmitBtn.textContent = t("formSubmit");
+          }
+        }
       });
     }
 
@@ -830,6 +898,7 @@
         bookingForm.reset();
         formSuccessEl.hidden = true;
         formErrorEl.hidden = true;
+        formMailtoLink.hidden = false;
         bookingForm.hidden = false;
       });
     }

@@ -347,6 +347,7 @@
 
           <div class="booking-form-wrap reveal">
             <form id="booking-form" class="minimal-form" novalidate>
+              <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
               <div class="form-row-2">
                 <div class="field">
                   <label for="f-name" class="field-label mono" data-i18n="formNameLabel">Name</label>
@@ -411,15 +412,15 @@
               <p class="form-error" id="form-error" role="alert" hidden></p>
 
               <div class="form-actions">
-                <button type="submit" class="btn btn-primary" data-i18n="formSubmit">Send Inquiry</button>
+                <button type="submit" class="btn btn-primary" id="form-submit-btn" data-i18n="formSubmit">Send Inquiry</button>
               </div>
             </form>
 
             <div class="form-success" id="form-success" hidden role="status" aria-live="polite">
               <span class="status-dot" aria-hidden="true"></span>
-              <h3 class="form-success-title" data-i18n="formSuccessTitle">Inquiry ready.</h3>
-              <p class="form-success-body" data-i18n="formSuccessBody">
-                Thank you for reaching out to SYRUS AKA 1996. Click below to send this message directly via your email app.
+              <h3 class="form-success-title" id="form-success-title" data-i18n="formSuccessTitle">Message sent.</h3>
+              <p class="form-success-body" id="form-success-body" data-i18n="formSuccessBody">
+                Thank you for reaching out to SYRUS AKA 1996. Your booking inquiry has been delivered directly to djsyrus2018@gmail.com.
               </p>
               <div class="form-success-actions">
                 <a href="#" class="btn btn-primary" id="form-mailto-link" data-i18n="formMailtoBtn">Open in Email Client</a>
